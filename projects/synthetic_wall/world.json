@@ -1,0 +1,29 @@
+{
+  "project_id": "synthetic_wall",
+  "face_id": "wall_front",
+  "plane_frame": {
+    "origin": [0.0, 0.0, 0.0],
+    "basis_u": [1.0, 0.0, 0.0],
+    "basis_v": [0.0, 1.0, 0.0],
+    "normal": [0.0, 0.0, 1.0],
+    "H_true_px": [[120.0, 20.0, 100.0], [10.0, 110.0, 50.0], [0.01, 0.005, 1.0]]
+  },
+  "reference_points": [
+    {"label": "c0", "world_uv": [0.0, 0.0], "role": "solve"},
+    {"label": "c1", "world_uv": [4.0, 0.0], "role": "solve"},
+    {"label": "c2", "world_uv": [4.0, 3.0], "role": "solve"},
+    {"label": "c3", "world_uv": [0.0, 3.0], "role": "solve"},
+    {"label": "h0", "world_uv": [1.0, 1.0], "role": "holdout"},
+    {"label": "h1", "world_uv": [2.0, 1.5], "role": "holdout"},
+    {"label": "h2", "world_uv": [3.0, 2.0], "role": "holdout"}
+  ],
+  "known_lengths": [
+    {"label": "bottom", "a": [0.0, 0.0], "b": [4.0, 0.0], "length_m": 4.0},
+    {"label": "left", "a": [0.0, 0.0], "b": [0.0, 3.0], "length_m": 3.0}
+  ],
+  "edge_definitions": [
+    {"edge_id": "bottom", "a": [0.0, 0.0], "b": [4.0, 0.0], "mid": [2.0, 0.0]}
+  ],
+  "unit": "m",
+  "surface_note": "outer wall surface, no thickness"
+}

@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {"case_id": "P0_front_normal", "handle_id": "h_world_left", "predicates": ["A1", "A3", "A4", "A5", "A6", "A13"], "travel_px": 400.0, "speed_px_s": 200.0, "start_hint_uv": [0.2, 0.5], "priority": "P0"},
+    {"case_id": "P0_miss_outside", "handle_id": "h_world_right", "predicates": ["A2"], "travel_px": 200.0, "speed_px_s": 200.0, "start_hint_uv": [0.3, 0.5], "priority": "P0"},
+    {"case_id": "P1_far_end", "handle_id": "h_world_right", "predicates": ["A3", "A11"], "travel_px": 300.0, "speed_px_s": 150.0, "start_hint_uv": [0.4, 0.5], "priority": "P1"},
+    {"case_id": "P1_min_limit", "handle_id": "h_world_left", "predicates": ["A9"], "travel_px": 500.0, "speed_px_s": 200.0, "start_hint_uv": [0.2, 0.5], "priority": "P1"},
+    {"case_id": "P1_isolation", "handle_id": "h_world_left", "predicates": ["A7"], "travel_px": 300.0, "speed_px_s": 200.0, "start_hint_uv": [0.2, 0.5], "priority": "P1"}
+  ]
+}

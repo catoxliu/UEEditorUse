@@ -1,0 +1,18 @@
+{
+  "handles": [
+    {
+      "handle_id": "__FILL_ME__",
+      "face_id": "__FILL_ME__",
+      "handle_class": "__FILL_ME__",
+      "drag_axis_world": [0.0, 0.0],
+      "limit_min_m": null,
+      "limit_max_m": null,
+      "delta_spec_m": null,
+      "delta_spec_px": 3.0,
+      "snap_step_m": null,
+      "expected_screen_size_m": null,
+      "label": "__FILL_ME__",
+      "priority": "P0"
+    }
+  ]
+}

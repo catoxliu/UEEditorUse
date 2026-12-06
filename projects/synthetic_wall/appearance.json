@@ -1,0 +1,12 @@
+{
+  "appearance": [
+    {"handle_id": "h_world_left", "state": "default", "key_type": "color", "color_hsv_min": [110, 200, 200], "color_hsv_max": [130, 255, 255]},
+    {"handle_id": "h_world_left", "state": "hover", "key_type": "color", "color_hsv_min": [20, 200, 200], "color_hsv_max": [40, 255, 255]},
+    {"handle_id": "h_world_left", "state": "active", "key_type": "color", "color_hsv_min": [0, 200, 200], "color_hsv_max": [10, 255, 255]},
+    {"handle_id": "h_world_left", "state": "disabled", "key_type": "color", "color_hsv_min": [0, 0, 100], "color_hsv_max": [180, 30, 160]},
+    {"handle_id": "h_screen_left", "state": "default", "key_type": "color", "color_hsv_min": [110, 180, 200], "color_hsv_max": [130, 235, 255]},
+    {"handle_id": "h_screen_left", "state": "hover", "key_type": "color", "color_hsv_min": [20, 180, 200], "color_hsv_max": [40, 235, 255]},
+    {"handle_id": "h_screen_left", "state": "active", "key_type": "color", "color_hsv_min": [0, 180, 200], "color_hsv_max": [10, 235, 255]},
+    {"handle_id": "h_screen_left", "state": "disabled", "key_type": "color", "color_hsv_min": [0, 0, 100], "color_hsv_max": [180, 30, 160]}
+  ]
+}

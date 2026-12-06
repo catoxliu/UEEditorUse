@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vir"
+version = "0.1.0"
+description = "Engine-agnostic visual interaction regression framework"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "opencv-contrib-python>=4.9",
+    "pydantic>=2.5",
+]
+
+[project.optional-dependencies]
+win = ["dxcam>=0.0.5"]
+synth = ["pygame>=2.5"]
+dev = [
+    "pytest>=8",
+    "ruff>=0.4",
+    "pygame>=2.5",
+]
+
+[project.scripts]
+vir = "vir.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["vir*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "integration: requires a real Windows machine and display",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

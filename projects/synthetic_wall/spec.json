@@ -1,0 +1,60 @@
+{
+  "handles": [
+    {
+      "handle_id": "h_world_left",
+      "face_id": "wall_front",
+      "handle_class": "world_space",
+      "drag_axis_world": [1.0, 0.0],
+      "limit_min_m": 0.5,
+      "limit_max_m": 3.5,
+      "delta_spec_m": 1.0,
+      "delta_spec_px": 8.0,
+      "snap_step_m": null,
+      "expected_screen_size_m": 0.4,
+      "label": "world-space handle left",
+      "priority": "P0"
+    },
+    {
+      "handle_id": "h_world_right",
+      "face_id": "wall_front",
+      "handle_class": "world_space",
+      "drag_axis_world": [1.0, 0.0],
+      "limit_min_m": 0.5,
+      "limit_max_m": 3.5,
+      "delta_spec_m": 1.0,
+      "delta_spec_px": 8.0,
+      "snap_step_m": null,
+      "expected_screen_size_m": 0.4,
+      "label": "world-space handle right",
+      "priority": "P1"
+    },
+    {
+      "handle_id": "h_screen_left",
+      "face_id": "wall_front",
+      "handle_class": "screen_space",
+      "drag_axis_world": [1.0, 0.0],
+      "limit_min_m": 0.5,
+      "limit_max_m": 3.5,
+      "delta_spec_m": 1.0,
+      "delta_spec_px": 8.0,
+      "snap_step_m": null,
+      "expected_screen_size_m": null,
+      "label": "screen-space handle left",
+      "priority": "P1"
+    },
+    {
+      "handle_id": "h_screen_right",
+      "face_id": "wall_front",
+      "handle_class": "screen_space",
+      "drag_axis_world": [1.0, 0.0],
+      "limit_min_m": 0.5,
+      "limit_max_m": 3.5,
+      "delta_spec_m": 1.0,
+      "delta_spec_px": 8.0,
+      "snap_step_m": null,
+      "expected_screen_size_m": null,
+      "label": "screen-space handle right",
+      "priority": "P1"
+    }
+  ]
+}
